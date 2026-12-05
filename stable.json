@@ -1,10 +1,10 @@
 {
   "channel": "stable",
   "commit": "802b867e4421adb8c3839f93a4d677049a1f64e5",
-  "issued_at": "2026-12-04T18:05:07.474808Z",
+  "issued_at": "2026-12-05T18:06:31.594106Z",
   "notes_url": "https://github.com/Milfslayer419/WAR-Core/blob/802b867e4421adb8c3839f93a4d677049a1f64e5/docs/hermes-supervisor-compatibility.md",
   "schema_version": 2,
-  "signature": "LZ8/K1JDPz2Nl51ZtcUiS+hpHGC5M/KVx8hiqL2VNixtCILwemGWF5sfeDY80/gG+qNFLT+SsA4FO/C/xj5hAw==",
+  "signature": "p0wW0lB5sHSxXxT+NorNbvKy4N6ZgKBqjZv/mjcFrPwcyNJpIxIK7azR2Qz6CxB5H1dGBhMEGreqCdkc4BCjAw==",
   "version": "2.27.3",
   "worker": {
     "bytes": 254294,
